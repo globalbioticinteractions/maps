@@ -1,0 +1,269 @@
+{
+  "@context" : [ "http://www.w3.org/ns/csvw", {
+    "@language" : "en"
+  } ],
+  "rdfs:comment" : [ "inspired by https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/" ],
+  "tables" : [ {
+    "@context" : [ "http://www.w3.org/ns/csvw", {
+      "@language" : "en"
+    } ],
+    "rdfs:comment" : [ "inspired by https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/" ],
+    "url" : "AMF-host_genbankdata_2024_01_25.csv",
+    "dcterms:bibliographicCitation" : "Kivlin et al. 2025. Microbial Atlas of Predicted Species (MAPS): Arbuscular Mycorrhizal Fungi Records Derived from GenBank. Personal Communication.",
+    "delimiter" : ",",
+    "headerRowCount" : 1,
+    "null" : [ "" ],
+    "interactionTypeName": "symbiontOf",
+    "interactionTypeId": "http://purl.obolibrary.org/obo/RO_0002440",
+    "sourceBodyPartName": "root",
+    "tableSchema" : {
+      "columns" : [ {
+        "name" : "referenceUrl",
+        "titles" : "Accession",
+        "datatype" : {
+	  "base": "string",
+          "valueUrl": "https://www.ncbi.nlm.nih.gov/nuccore/{referenceUrl}"
+        }
+      }, {
+        "name" : "MAARJAM_ID",
+        "titles" : "MAARJAM_ID",
+        "datatype" : "string"
+      }, {
+        "name" : "Gene",
+        "titles" : "Gene",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonName",
+        "titles" : "Host_Plant_Species",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonGenusName",
+        "titles" : "Plant Genus",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonFamilyName",
+        "titles" : "Plant Family",
+        "datatype" : "string"
+      }, {
+        "name" : "Root/soil",
+        "titles" : "Root/soil",
+        "datatype" : "string"
+      }, {
+        "name" : "localityName",
+        "titles" : "Location",
+        "datatype" : "string"
+      }, {
+        "name" : "Continent",
+        "titles" : "Continent",
+        "datatype" : "string"
+      }, {
+        "name" : "decimalLatitude",
+        "titles" : "Latitude",
+        "datatype" : "string"
+      }, {
+        "name" : "decimalLongitude",
+        "titles" : "Longitude",
+        "datatype" : "string"
+      }, {
+        "name" : "Elevation (m)",
+        "titles" : "Elevation (m)",
+        "datatype" : "string"
+      }, {
+        "name" : "habitatName",
+        "titles" : "Habitat",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonClassName",
+        "titles" : "AMF Class",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonOrderName",
+        "titles" : "AMF Order",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonFamilyName",
+        "titles" : "AMF Family",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonGenusName",
+        "titles" : "AMF Genus",
+        "datatype" : "string"
+      }, {
+        "name" : "author",
+        "titles" : "Author",
+        "datatype" : "string"
+      }, {
+        "name" : "journal",
+        "titles" : "Reference",
+        "datatype" : "string"
+      }, {
+        "name" : "title",
+        "titles" : "Title",
+        "datatype" : "string"
+      }, {
+        "name" : "referenceDoi",
+        "titles" : "DOI",
+        "datatype" : "string"
+      }, {
+        "name" : "Notes",
+        "titles" : "Notes",
+        "datatype" : "string"
+      }, {
+        "name" : "Growth Form",
+        "titles" : "Growth Form",
+        "datatype" : "string"
+      }, {
+        "name" : "Tax Group",
+        "titles" : "Tax Group",
+        "datatype" : "string"
+      }, {
+        "name" : "Life Cycle",
+        "titles" : "Life Cycle",
+        "datatype" : "string"
+      }, {
+        "name" : "Native status",
+        "titles" : "Native status",
+        "datatype" : "string"
+      }, {
+        "name" : "Growth Habit",
+        "titles" : "Growth Habit",
+        "datatype" : "string"
+      }, {
+        "name" : "Agric/Nat",
+        "titles" : "Agric/Nat",
+        "datatype" : "string"
+      }, {
+        "name" : "Physiology",
+        "titles" : "Physiology",
+        "datatype" : "string"
+      } ]
+    }
+  }, {
+    "@context" : [ "http://www.w3.org/ns/csvw", {
+      "@language" : "en"
+    } ],
+    "rdfs:comment" : [ "inspired by https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/" ],
+    "url" : "EMFungiGenBank_2025_06_02.csv",
+    "dcterms:bibliographicCitation" : "Kivlin et al. 2025. Microbial Atlas of Predicted Species (MAPS): Ectomycorrhizal Fungi Records derived from GenBank. Personal Communication.",
+    "delimiter" : ",",
+    "headerRowCount" : 1,
+    "null" : [ "" ],
+    "interactionTypeName": "symbiontOf",
+    "interactionTypeId": "http://purl.obolibrary.org/obo/RO_0002440",
+    "sourceBodyPartName": "root",
+    "tableSchema" : {
+      "columns" : [ {
+        "name" : "author",
+        "titles" : "Authors",
+        "datatype" : "string"
+      }, {
+        "name" : "title",
+        "titles" : "Title",
+        "datatype" : "string"
+      }, {
+        "name" : "journal",
+        "titles" : "Reference",
+        "datatype" : "string"
+      }, {
+        "name" : "",
+        "titles" : "",
+        "datatype" : "string"
+      }, {
+        "name" : "referenceUrl",
+        "titles" : "Accession",
+        "datatype" : {
+          "base": "string",
+          "valueUrl": "https://www.ncbi.nlm.nih.gov/nuccore/{referenceUrl}"
+         }
+      }, {
+        "name" : "Continent",
+        "titles" : "Continent",
+        "datatype" : "string"
+      }, {
+        "name" : "Country",
+        "titles" : "Country",
+        "datatype" : "string"
+      }, {
+        "name" : "State",
+        "titles" : "State",
+        "datatype" : "string"
+      }, {
+        "name" : "decimalLatitude",
+        "titles" : "Latitude",
+        "datatype" : "string"
+      }, {
+        "name" : "decimalLongitude",
+        "titles" : "Longitude",
+        "datatype" : "string"
+      }, {
+        "name" : "Gene",
+        "titles" : "Gene",
+        "datatype" : "string"
+      }, {
+        "name" : "Ecoregion",
+        "titles" : "Ecoregion",
+        "datatype" : "string"
+      }, {
+        "name" : "sourceTaxonName",
+        "titles" : "Plant Species",
+        "datatype" : "string"
+      }, {
+        "name" : "Roots/Soil",
+        "titles" : "Roots/Soil",
+        "datatype" : "string"
+      }, {
+        "name" : "OUT_97",
+        "titles" : "OUT_97",
+        "datatype" : "string"
+      }, {
+        "name" : "RDP_ID",
+        "titles" : "RDP_ID",
+        "datatype" : "string"
+      }, {
+        "name" : "NCBI_ID",
+        "titles" : "NCBI_ID",
+        "datatype" : "string"
+      }, {
+        "name" : "GreenupDay",
+        "titles" : "GreenupDay",
+        "datatype" : "string"
+      }, {
+        "name" : "Guild",
+        "titles" : "Guild",
+        "datatype" : "string"
+      }, {
+        "name" : "",
+        "titles" : "",
+        "datatype" : "string"
+      }, {
+        "name" : "UNITE_ID",
+        "titles" : "UNITE_ID",
+        "datatype" : "string"
+      }, {
+        "name" : "targetTaxonName",
+        "titles" : "EM_Species",
+        "datatype" : "string"
+      }, {
+        "name" : "",
+        "titles" : "",
+        "datatype" : "string"
+      }, {
+        "name" : "",
+        "titles" : "",
+        "datatype" : "string"
+      }, {
+        "name" : "",
+        "titles" : "",
+        "datatype" : "string"
+      }, {
+        "name" : "",
+        "titles" : "",
+        "datatype" : "string"
+      }, {
+        "name" : "",
+        "titles" : "",
+        "datatype" : "string"
+      } ]
+    }
+  } ]
+}
