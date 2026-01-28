@@ -13,8 +13,8 @@
     "delimiter" : ",",
     "headerRowCount" : 1,
     "null" : [ "" ],
-    "interactionTypeName": "symbiontOf",
-    "interactionTypeId": "http://purl.obolibrary.org/obo/RO_0002440",
+    "interactionTypeName": "arbuscularMycorrhizalHostOf",
+    "interactionTypeId": "http://purl.obolibrary.org/obo/RO_0002806",
     "sourceBodyPartName": "root",
     "tableSchema" : {
       "columns" : [ {
@@ -148,8 +148,8 @@
     "delimiter" : ",",
     "headerRowCount" : 1,
     "null" : [ "" ],
-    "interactionTypeName": "symbiontOf",
-    "interactionTypeId": "http://purl.obolibrary.org/obo/RO_0002440",
+    "interactionTypeName": "ectomycorrhizalHostOf",
+    "interactionTypeId": "http://purl.obolibrary.org/obo/RO_0002804",
     "sourceBodyPartName": "root",
     "tableSchema" : {
       "columns" : [ {
