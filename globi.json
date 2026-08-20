@@ -165,7 +165,7 @@
         "titles" : "Reference",
         "datatype" : "string"
       }, {
-        "name" : "",
+        "name" : "referenceDoi",
         "titles" : "",
         "datatype" : "string"
       }, {
